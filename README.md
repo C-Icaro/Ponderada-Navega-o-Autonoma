@@ -139,13 +139,11 @@ Com essas informações já é possível chegar no alvo, mas ainda precisamos tr
 
 ![alt text](image-8.png)
 
-13:25 - Como o robô não sabe quais posições estão livres, o 
+13:25 - Como o robô não sabe quais posições estão livres, os pontos que ele não conhece são marcados como "?". A cada movimentação o mapa conhecido cresce em um 3x3 com o robô no centro, dessa forma ele mapeia em todas as direções e avança para a próxima casa livre. 
 
 ![alt text](image-7.png)
 
-## Movimentação do robô nos 11 mapas
-
-O robô reproduziu a rota da parte 1 em todos os mapas. O total soma os movimentos de exploração e retorno aos do percurso final até o alvo.
+13:30 - Dessa forma conseguimos explorar o mapa todo e fundamentar o caminho escolhido na etapa 1.
 
 | Mapa | Movimentos para explorar e voltar ao início | Movimentos do início ao alvo | Total de movimentos |
 |---|---:|---:|---:|
