@@ -68,24 +68,6 @@ No mapa 1, foram **780 movimentos para explorar e voltar**, seguidos de **102 pa
 /usr/bin/python3 verificar_rota.py culling_games/src/cg/maps/1.csv evidencias/mapa-1.json
 ```
 
-### Verificação dos 11 mapas
-
-Em cada execução, o robô voltou ao início depois de explorar e percorreu a rota calculada sobre seu próprio mapa. A comparação confirmou a mesma sequência de movimentos e posições da parte 1 nos 11 casos.
-
-| Mapa | Movimentos de exploração e retorno | Passos da rota final |
-|---|---:|---:|
-| `1.csv` | 780 | 102 |
-| `2.csv` | 780 | 102 |
-| `3.csv` | 780 | 192 |
-| `4.csv` | 780 | 114 |
-| `5.csv` | 780 | 204 |
-| `6.csv` | 780 | 110 |
-| `7.csv` | 780 | 96 |
-| `8.csv` | 780 | 164 |
-| `9.csv` | 780 | 190 |
-| `10.csv` | 780 | 48 |
-| `test.csv` | 1454 | 25 |
-
 ---
 ## Log de evolução
 
@@ -160,3 +142,21 @@ Com essas informações já é possível chegar no alvo, mas ainda precisamos tr
 13:25 - Como o robô não sabe quais posições estão livres, o 
 
 ![alt text](image-7.png)
+
+## Movimentação do robô nos 11 mapas
+
+O robô reproduziu a rota da parte 1 em todos os mapas. O total soma os movimentos de exploração e retorno aos do percurso final até o alvo.
+
+| Mapa | Movimentos para explorar e voltar ao início | Movimentos do início ao alvo | Total de movimentos |
+|---|---:|---:|---:|
+| `1.csv` | 780 | 102 | 882 |
+| `2.csv` | 780 | 102 | 882 |
+| `3.csv` | 780 | 192 | 972 |
+| `4.csv` | 780 | 114 | 894 |
+| `5.csv` | 780 | 204 | 984 |
+| `6.csv` | 780 | 110 | 890 |
+| `7.csv` | 780 | 96 | 876 |
+| `8.csv` | 780 | 164 | 944 |
+| `9.csv` | 780 | 190 | 970 |
+| `10.csv` | 780 | 48 | 828 |
+| `test.csv` | 1.454 | 25 | 1.479 |
